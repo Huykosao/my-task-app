@@ -20,7 +20,7 @@ app.use(cors({
   credentials: false,
 }));
 app.use(express.json());
-
+// health check
 app.get('/api/health', (_req, res) => {
   res.json({ ok: true });
 });
